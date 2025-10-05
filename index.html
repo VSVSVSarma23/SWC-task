@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Explorer</title>
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+  <header class="app-header">
+    <h1>🍴 Food Explorer</h1>
+  </header>
+
+  <div class="finder-box">
+    <input type="text" id="foodInput" placeholder="Search for a dish...">
+    <button onclick="findMeals()">Go</button>
+  </div>
+
+  <div class="meal-grid" id="mealGrid"></div>
+
+  <div class="popup" id="mealPopup">
+    <div class="popup-body">
+      <span class="popup-close" onclick="hidePopup()">&times;</span>
+      <h2 id="mealName"></h2>
+      <img id="mealImg" class="meal-photo">
+      <h3>Ingredients</h3>
+      <ul id="mealIngredients"></ul>
+      <h3>Steps</h3>
+      <p id="mealSteps"></p>
+      <button class="save-btn" onclick="addFavorite()">💖 Save Recipe</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

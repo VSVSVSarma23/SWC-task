@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #f0f4f9;
+  color: #222;
+}
+
+.app-header {
+  background: linear-gradient(90deg, #00bfa6, #5e60ce);
+  padding: 1rem;
+  text-align: center;
+  color: white;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.finder-box {
+  display: flex;
+  justify-content: center;
+  margin: 1.5rem;
+}
+
+.finder-box input {
+  padding: 0.6rem;
+  width: 60%;
+  border: 2px solid #5e60ce;
+  border-radius: 8px 0 0 8px;
+  outline: none;
+}
+
+.finder-box button {
+  padding: 0.6rem 1rem;
+  border: none;
+  background: #5e60ce;
+  color: white;
+  cursor: pointer;
+  border-radius: 0 8px 8px 0;
+  transition: background 0.3s;
+}
+
+.finder-box button:hover {
+  background: #4e4fbf;
+}
+
+.meal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.meal-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.12);
+  overflow: hidden;
+  transition: transform 0.2s;
+}
+
+.meal-card:hover {
+  transform: translateY(-5px);
+}
+
+.meal-card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+}
+
+.meal-info {
+  padding: 0.8rem;
+}
+
+.meal-info h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.meal-info button {
+  background: #00bfa6;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.meal-info button:hover {
+  background: #009e8a;
+}
+
+.popup {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(30,30,30,0.7);
+  justify-content: center;
+  align-items: center;
+}
+
+.popup-body {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  max-width: 600px;
+  width: 90%;
+  max-height: 80vh;
+  overflow-y: auto;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+.popup-close {
+  float: right;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.meal-photo {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+
+.save-btn {
+  background: #5e60ce;
+  border: none;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: background 0.3s;
+}
+
+.save-btn:hover {
+  background: #4949b9;
+}
